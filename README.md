@@ -42,3 +42,11 @@ Set `max-usdc-per-call` at or above the agent's price when paying with a wallet.
 ## License
 
 [See the license for terms of use.](LICENSE)
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
