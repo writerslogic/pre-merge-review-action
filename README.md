@@ -38,3 +38,7 @@ The same action also runs agents that read the checkout instead of the PR diff, 
 | `reference-verifier` | Retracted, nonexistent and mismatched references in your .bib files | $1.50 | [writerslogic/citation-retraction-check](https://github.com/writerslogic/citation-retraction-check) |
 
 Set `max-usdc-per-call` at or above the agent's price when paying with a wallet. The inputs for each agent are listed in `action.yml`.
+
+## License
+
+[See the license for terms of use.](LICENSE)
